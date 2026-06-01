@@ -28,9 +28,9 @@ dependencies {
     implementation("io.micrometer:micrometer-registry-prometheus")
     implementation("org.springframework.boot:spring-boot-starter-validation")
     implementation("com.fasterxml.jackson.module:jackson-module-kotlin")
-    implementation("io.nats:jnats:2.25.2")
-    implementation("org.apache.tika:tika-core:3.3.0")
-    implementation("org.apache.tika:tika-parsers-standard-package:3.3.0")
+    implementation("io.nats:jnats:2.25.3")
+    implementation("org.apache.tika:tika-core:3.3.1")
+    implementation("org.apache.tika:tika-parsers-standard-package:3.3.1")
 
     runtimeOnly("org.postgresql:postgresql")
     runtimeOnly("org.flywaydb:flyway-database-postgresql")
